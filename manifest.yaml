@@ -1,5 +1,5 @@
-name: guijin-stock-select
-slug: guijin-stock-select
+name: huimaqiang
+slug: huimaqiang
 version: 1.0.0
 description: "用金安国纪基因筛全A股，找出业绩真反转、台阶式主升早中段、尚未走完的3-6只标的。"
 description_en: "A-share screener for the Guijin Guoji (002636) gene: genuine earnings reversal, early/mid step-ascent, not yet topped."
