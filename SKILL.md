@@ -4,14 +4,16 @@ display_name: 金安基因·回马枪选股
 display_name_en: Guijin Gene Stock Screener
 description: "Use when the user asks to 选股 / 跑选股 / 用回马枪战法选股 / 找具备金安基因的标的. Runs a full-market A-share stock screen for stocks matching the 金安国纪(002636) gene — a genuine earnings reversal still early-to-mid in its re-rating (step ascent, washout not breaking the prior low, plenty of room below the 52-week high, moderate volume launch rather than a pumped high-flier). When the user types the short trigger word '选股', this skill is what to run."
 description_zh: 用「金安国纪基因」筛全A股，找出业绩真反转、处于台阶式主升早中段、尚未走完到顶的标的，输出少而精的3-6只候选清单与基因对照。
+description_en: "A-share stock screener that finds stocks matching the Guijin Guoji (002636) gene: genuine earnings reversal, early/mid step-ascent trend, not yet topped out. Returns a focused 3-6 candidate list with gene-match and rationale."
 description_en: A-share stock screener that finds stocks matching the Guijin Guoji (002636) gene: genuine earnings reversal, early/mid step-ascent trend, not yet topped out. Returns a focused 3-6 candidate list with gene-match and rationale.
 examples_zh:
 - "选股"
 - "用回马枪战法帮我选股"
 - "找具备金安基因的股票"
-examples_en:
-- "Run the stock screener"
-- "Find A-shares matching the Guijin gene"
+ examples_en:
+    - "Run the stock screener"
+    - "Find A-shares matching the Guijin gene"
+    - "Find stocks with the Guijin gene"
 version: 1.0.0
 author: "回马枪战法"
 allowed-tools: "bash,python,workflow"
