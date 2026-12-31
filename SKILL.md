@@ -1,5 +1,5 @@
 ---
-name: guijin-stock-select
+name: huimaqiang
 display_name: 金安基因·回马枪选股
 display_name_en: Guijin Gene Stock Screener
 description: "Use when the user asks to 选股 / 跑选股 / 用回马枪战法选股 / 找具备金安基因的标的. Runs a full-market A-share stock screen for stocks matching the 金安国纪(002636) gene — a genuine earnings reversal still early-to-mid in its re-rating (step ascent, washout not breaking the prior low, plenty of room below the 52-week high, moderate volume launch rather than a pumped high-flier). When the user types the short trigger word '选股', this skill is what to run."
